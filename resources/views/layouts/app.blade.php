@@ -90,5 +90,6 @@
     </header>
     <main class="page-shell">@yield('content')</main>
     <footer class="site-footer"><span>Payments handled securely by your selected provider.</span><span>{{ config('app.name', 'Checkout') }}</span></footer>
+    @stack('scripts')
 </body>
 </html>
